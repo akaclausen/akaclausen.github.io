@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Base Photography | Anthony Clausen</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="gallery.css">
+
+    <script src="gallery.js" defer></script>
+
+</head>
+
+
+<body class="gp-body" data-gallery="base">
+
+    <main class="gp-page">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="gp-header">
+
+            <h1>PHOTOGRAPHY - <span>BASE</span></h1>
+
+            <div class="gp-header-line"></div>
+
+            <a href="index.html" class="gp-back">
+                BACK
+            </a>
+
+        </header>
+
+
+        <!-- ================= IMAGE VIEWER ================= -->
+
+        <section class="gp-viewer">
+
+            <div class="gp-preview-area">
+
+
+                <!-- IMAGE NAVIGATION -->
+
+                <div class="gp-image-controls">
+
+                    <button id="previousImage"
+                            class="gp-control"
+                            aria-label="Previous image">
+                        &#8592;
+                    </button>
+
+                    <button id="expandImage"
+                            class="gp-control"
+                            aria-label="Expand image">
+                        &#10530;
+                    </button>
+
+                    <button id="nextImage"
+                            class="gp-control"
+                            aria-label="Next image">
+                        &#8594;
+                    </button>
+
+                </div>
+
+
+                <!-- LARGE IMAGE PREVIEW -->
+
+                <div class="gp-preview-container">
+
+                    <!-- insert image -->
+                    <img id="mainPreview"
+                         class="gp-main-image"
+                         src="images/IMG_0310.JPG"
+                         alt="Base photography preview">
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= GALLERY ================= -->
+
+            <section class="gp-gallery-area">
+
+
+                <!-- VERTICAL SCROLLBAR -->
+
+                <div class="gp-scrollbar">
+
+                    <button id="galleryScrollUp"
+                            class="gp-scroll-arrow"
+                            aria-label="Scroll gallery up">
+                        &#8963;
+                    </button>
+
+                    <div id="galleryScrollTrack"
+                         class="gp-scroll-track">
+
+                        <div class="gp-dashed-track"></div>
+
+                        <div id="galleryScrollThumb"
+                             class="gp-scroll-thumb"
+                             tabindex="0"
+                             role="scrollbar"
+                             aria-label="Gallery scrollbar"
+                             aria-controls="galleryGrid"
+                             aria-orientation="vertical"
+                             aria-valuemin="0"
+                             aria-valuemax="100"
+                             aria-valuenow="0">
+                        </div>
+
+                    </div>
+
+                    <button id="galleryScrollDown"
+                            class="gp-scroll-arrow"
+                            aria-label="Scroll gallery down">
+                        &#8964;
+                    </button>
+
+                </div>
+
+
+                <!-- GALLERY CONTENT -->
+
+                <div class="gp-gallery-content">
+
+                    <h2 class="gp-gallery-title">
+                        GALLERY
+                    </h2>
+
+                    <div id="galleryGrid"
+                         class="gp-gallery-grid">
+
+                        <!-- Images loaded through gallery.js -->
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FULLSCREEN VIEW ================= -->
+
+    <dialog id="imageLightbox"
+            class="gp-lightbox">
+
+        <button id="closeLightbox"
+                class="gp-close-lightbox"
+                aria-label="Close expanded image">
+            &times;
+        </button>
+
+        <button id="fullscreenPrevious"
+                class="gp-fullscreen-previous"
+                aria-label="Previous image">
+            &#8592;
+        </button>
+
+        <!-- insert image (automatically updated) -->
+        <img id="lightboxImage"
+             class="gp-lightbox-image"
+             alt="Expanded photograph">
+
+        <button id="fullscreenNext"
+                class="gp-fullscreen-next"
+                aria-label="Next image">
+            &#8594;
+        </button>
+
+    </dialog>
+
+</body>
+
+</html>

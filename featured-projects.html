@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Featured Projects | Anthony Clausen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="featured.css">
+
+    <script src="featured.js" defer></script>
+
+</head>
+
+<body class="fp-body">
+
+    <main class="fp-page">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="fp-header">
+
+            <h1>FEATURED <span>PROJECTS</span></h1>
+
+            <div class="fp-header-line"></div>
+
+            <a href="index.html" class="fp-back">
+                BACK
+            </a>
+
+        </header>
+
+
+        <!-- ================= MAIN LAYOUT ================= -->
+
+        <section class="fp-layout">
+
+
+            <!-- ================= LEFT SIDEBAR ================= -->
+
+            <aside class="fp-sidebar">
+
+
+                <!-- PROJECT DROPDOWN MENU -->
+
+                <div class="fp-dropdown-container">
+
+                    <select id="projectSelect"
+                            class="fp-dropdown"
+                            aria-label="Select featured project">
+
+                        <option value="camp-slaughter">
+                            CAMP SLAUGHTER II
+                        </option>
+
+                        <option value="option-2">
+                            OPTION 2
+                        </option>
+
+                        <option value="option-3">
+                            OPTION 3
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ================= ABOUT SECTION ================= -->
+
+                <div class="fp-about">
+
+                    <h2>ABOUT</h2>
+
+                    <div id="projectDescription"
+                         class="fp-description">
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+
+            <!-- VERTICAL DIVIDER -->
+
+            <div class="fp-divider"></div>
+
+
+            <!-- ================= RIGHT SIDE ================= -->
+
+            <section class="fp-viewer">
+
+
+                <!-- ================= LARGE IMAGE PREVIEW ================= -->
+
+                <div class="fp-preview-area">
+
+
+                    <!-- IMAGE NAVIGATION BUTTONS -->
+
+                    <div class="fp-image-controls">
+
+                        <button id="previousImage"
+                                class="fp-control"
+                                type="button"
+                                aria-label="Previous image">
+
+                            &#8592;
+
+                        </button>
+
+
+                        <button id="expandImage"
+                                class="fp-control"
+                                type="button"
+                                aria-label="Expand image">
+
+                            &#10530;
+
+                        </button>
+
+
+                        <button id="nextImage"
+                                class="fp-control"
+                                type="button"
+                                aria-label="Next image">
+
+                            &#8594;
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- MAIN IMAGE -->
+
+                    <div class="fp-preview-container">
+
+                        <!-- insert image (automatically updated) -->
+                        <img id="mainPreview"
+                             class="fp-main-image"
+                             src="images/IMG_0215.jpg"
+                             alt="Selected project image">
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= GALLERY ================= -->
+
+                <section class="fp-gallery-area">
+
+
+                    <!-- CUSTOM VERTICAL SCROLLBAR -->
+
+                    <div class="fp-scrollbar">
+
+                        <button id="galleryScrollUp"
+                                class="fp-scroll-arrow"
+                                type="button"
+                                aria-label="Scroll gallery up">
+
+                            &#8963;
+
+                        </button>
+
+
+                        <div class="fp-scroll-track"
+                             id="galleryScrollTrack">
+
+                            <div class="fp-dashed-track"></div>
+
+                            <div id="galleryScrollThumb"
+                                 class="fp-scroll-thumb"
+                                 tabindex="0"
+                                 role="scrollbar"
+                                 aria-label="Gallery scrollbar"
+                                 aria-controls="galleryGrid"
+                                 aria-orientation="vertical"
+                                 aria-valuemin="0"
+                                 aria-valuemax="100"
+                                 aria-valuenow="0">
+
+                            </div>
+
+                        </div>
+
+
+                        <button id="galleryScrollDown"
+                                class="fp-scroll-arrow"
+                                type="button"
+                                aria-label="Scroll gallery down">
+
+                            &#8964;
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- GALLERY CONTENT -->
+
+                    <div class="fp-gallery-content">
+
+                        <h2 class="fp-gallery-title">
+                            GALLERY
+                        </h2>
+
+
+                        <!-- IMAGE THUMBNAILS -->
+
+                        <div id="galleryGrid"
+                             class="fp-gallery-grid">
+
+                            <!-- Images automatically loaded here -->
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FULLSCREEN IMAGE ================= -->
+
+    <dialog id="imageLightbox"
+            class="fp-lightbox">
+
+        <button id="closeLightbox"
+                class="fp-close-lightbox"
+                type="button"
+                aria-label="Close expanded image">
+
+            &times;
+
+        </button>
+
+
+        <button id="fullscreenPrevious"
+                class="fp-fullscreen-previous"
+                type="button"
+                aria-label="Previous image">
+
+            &#8592;
+
+        </button>
+
+
+        <!-- insert image (automatically updated) -->
+        <img id="lightboxImage"
+             class="fp-lightbox-image"
+             alt="Expanded project image">
+
+
+        <button id="fullscreenNext"
+                class="fp-fullscreen-next"
+                type="button"
+                aria-label="Next image">
+
+            &#8594;
+
+        </button>
+
+    </dialog>
+
+</body>
+
+</html>
